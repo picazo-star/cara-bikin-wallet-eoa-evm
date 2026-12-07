@@ -1,0 +1,1 @@
+{"dependencies":{"ethers":"^6.13.0"},"description":"Cara bikin wallet EOA EVM pakai Muse — panduan + contoh kode ethers.js","license":"MIT","name":"cara-bikin-wallet-eoa-evm","scripts":{"balance":"node check-balance.mjs","create":"node create-wallet.mjs"},"type":"module","version":"1.0.0"}
